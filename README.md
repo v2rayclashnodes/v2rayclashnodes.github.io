@@ -1,4 +1,4 @@
-# 12月21日 | 最新Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/SSR节点高速免费节点，最高速度20.2M/S  更新时间 2026-12-21 12:14:53
+# 12月26日 | 最新V2ray节点/Shadowrocket节点/Singbox节点/SSR节点/Clash节点高速免费节点，最高速度20.9M/S  更新时间 2026-12-26 08:21:52
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://v2rayclashnodes.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://v2rayclashnodes.github.io/uploads/2026/12/0-20261221.yaml
-- https://v2rayclashnodes.github.io/uploads/2026/12/1-20261221.yaml
-- https://v2rayclashnodes.github.io/uploads/2026/12/2-20261221.yaml
-- https://v2rayclashnodes.github.io/uploads/2026/12/3-20261221.yaml
-- https://v2rayclashnodes.github.io/uploads/2026/12/4-20261221.yaml
+- https://v2rayclashnodes.github.io/uploads/2026/12/0-20261226.yaml
+- https://v2rayclashnodes.github.io/uploads/2026/12/1-20261226.yaml
+- https://v2rayclashnodes.github.io/uploads/2026/12/2-20261226.yaml
+- https://v2rayclashnodes.github.io/uploads/2026/12/3-20261226.yaml
+- https://v2rayclashnodes.github.io/uploads/2026/12/4-20261226.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://v2rayclashnodes.github.io/uploads/2026/12/0-20261221.txt
-- https://v2rayclashnodes.github.io/uploads/2026/12/1-20261221.txt
-- https://v2rayclashnodes.github.io/uploads/2026/12/2-20261221.txt
-- https://v2rayclashnodes.github.io/uploads/2026/12/3-20261221.txt
-- https://v2rayclashnodes.github.io/uploads/2026/12/4-20261221.txt
+- https://v2rayclashnodes.github.io/uploads/2026/12/0-20261226.txt
+- https://v2rayclashnodes.github.io/uploads/2026/12/1-20261226.txt
+- https://v2rayclashnodes.github.io/uploads/2026/12/2-20261226.txt
+- https://v2rayclashnodes.github.io/uploads/2026/12/3-20261226.txt
+- https://v2rayclashnodes.github.io/uploads/2026/12/4-20261226.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://v2rayclashnodes.github.io/uploads/2026/12/20261221.json
+- https://v2rayclashnodes.github.io/uploads/2026/12/20261226.json
 
 ## 更多Clash节点订阅 ：
 
